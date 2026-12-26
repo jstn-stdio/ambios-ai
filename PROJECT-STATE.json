@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "project": "AMBIOS AI",
-  "phase": "new-baseline-r068-implemented-local",
+  "phase": "new-baseline-r069-implemented-local",
   "latest_implemented_release": null,
   "latest_qualified_release": null,
-  "latest_proposed_release": "R069",
+  "latest_proposed_release": "R070",
   "current_task": "Implement the R062-R070 new baseline sequentially",
-  "next_action": "Define and implement R069 sustained operation contract",
+  "next_action": "Define and implement R070 private alpha release gate",
   "blockers": [
     "R061 source archive and executable implementation are absent",
     "No executable tests, package manifest, build entry point, or CI workflow are present",
@@ -20,6 +20,7 @@
     "R066 desktop activation state machine implemented with three additional passing unit tests; no GUI or OS integration claimed",
     "R067 restricted execution policy implemented with three additional passing unit tests; no OS sandbox claimed",
     "R068 checkpoint and recovery contract implemented with three additional passing unit tests; no process recovery claimed",
+    "R069 sustained-operation monitor implemented with three additional passing unit tests; no uptime claim",
     "159 source-like chat blocks were preserved privately; 25 structural candidates were reviewed and none met the complete-file promotion rule",
     "The chat claims 333 R061 files while its quoted manifest contains 331 path lines; archive verification is required"
   ],
@@ -55,6 +56,8 @@
     "qualification/release-gates/R067-ISOLATION-POLICY.md",
     "docs/releases/R068.md",
     "qualification/release-gates/R068-RECOVERY.md",
+    "docs/releases/R069.md",
+    "qualification/release-gates/R069-SUSTAINED-OPERATION.md",
     "docs/continuity/CHAT-CONTINUITY-INDEX.md",
     "docs/continuity/CHAT-CODE-ARTIFACT-INVENTORY.md",
     "docs/continuity/CHAT-SOURCE-EXCERPT-ASSESSMENT.md",
