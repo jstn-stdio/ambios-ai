@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "project": "AMBIOS AI",
-  "phase": "new-baseline-r062-implemented-local",
+  "phase": "new-baseline-r063-implemented-local",
   "latest_implemented_release": null,
   "latest_qualified_release": null,
-  "latest_proposed_release": "R063",
+  "latest_proposed_release": "R064",
   "current_task": "Implement the R062-R070 new baseline sequentially",
-  "next_action": "Define and implement R063 operational Chief of Staff against the R062 admission contract",
+  "next_action": "Define and implement R064 workstation model qualification contract",
   "blockers": [
     "R061 source archive and executable implementation are absent",
     "No executable tests, package manifest, build entry point, or CI workflow are present",
@@ -14,6 +14,7 @@
     "Technology setup is documented but not qualified because executable package, test, build, and CI infrastructure is absent",
     "The Desktop Tray conversation was inspected turn-by-turn; its referenced R061 archive and complete filename-identifiable source files are unavailable",
     "R062 local admission contract and receipt store implemented with six passing unit tests",
+    "R063 local Chief of Staff proposal planner implemented with three additional passing unit tests",
     "159 source-like chat blocks were preserved privately; 25 structural candidates were reviewed and none met the complete-file promotion rule",
     "The chat claims 333 R061 files while its quoted manifest contains 331 path lines; archive verification is required"
   ],
@@ -37,6 +38,8 @@
     "docs/continuity/SOURCE-RECOVERY-BLOCKER.md",
     "docs/architecture/decisions/ADR-001-NEW-IMPLEMENTATION-BASELINE.md",
     "qualification/release-gates/R062-ADMISSION.md",
+    "docs/releases/R063.md",
+    "qualification/release-gates/R063-CHIEF-OF-STAFF.md",
     "docs/continuity/CHAT-CONTINUITY-INDEX.md",
     "docs/continuity/CHAT-CODE-ARTIFACT-INVENTORY.md",
     "docs/continuity/CHAT-SOURCE-EXCERPT-ASSESSMENT.md",
