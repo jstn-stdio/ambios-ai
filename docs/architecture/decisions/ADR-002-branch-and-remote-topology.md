@@ -15,17 +15,16 @@ feature/* or hotfix/*
     development
           |
           v
-   release/*  --->  main  --->  prod
+   release/*  --->  main
 ```
 
 - `development` is the integration branch for active implementation.
 - `feature/<area>-<short-name>` branches start from `development` and merge back through pull requests.
-- `release/<version>` branches are cut from `development` for qualification and merge into both `main` and `prod` after acceptance.
-- `main` is the public integration and release-history branch.
-- `prod` is the production promotion branch and must never receive direct feature work.
-- `hotfix/<short-name>` branches start from `prod`; accepted hotfixes merge into `prod`, `main`, and `development`.
+- `release/<version>` branches are cut from `development` for qualification and merge into `main` after acceptance.
+- `main` is the public production, integration, and release-history branch.
+- `hotfix/<short-name>` branches start from `main`; accepted hotfixes merge into `main` and `development`.
 
-The current remote baseline has all three long-lived branches at the same scaffold commit. No release is implied by that equality.
+The current remote baseline has `main` and `development`; no release is implied by their initial equality.
 
 ## Remote topology
 
@@ -59,7 +58,7 @@ Until executable source, tests, and CI exist, the project remains in repository 
 
 ## Consequences
 
-- All implementation work targets `development`, keeping `main` and `prod` releasable.
+- All implementation work targets `development`, keeping `main` releasable.
 - Cross-repository coupling is explicit and reviewable.
 - Empty directories remain intentionally tracked with `.gitkeep` until their first implementation files arrive.
 - Branch creation does not qualify or release the application.
