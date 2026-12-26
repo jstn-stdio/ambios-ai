@@ -1,0 +1,1806 @@
+{
+  "schema_version": 1,
+  "kind": "continuity-gap-register",
+  "project": "AMBIOS AI",
+  "generated_from": {
+    "conversation": "(AMBIOS)Desktop Tray App Idea",
+    "conversation_id": "6b2a948f-182c-83ec-9461-6db270f9192c",
+    "turns_scanned": 114
+  },
+  "authority": "This register is not historical record content.",
+  "records": [
+    {
+      "id": "FV-002",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FV-003",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FV-004",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FV-005",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FV-006",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FV-007",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FV-008",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FV-009",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-002",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-003",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-004",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-005",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-006",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-007",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-008",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-009",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-010",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-011",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-012",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-013",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-014",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-015",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-016",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-017",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "HYP-018",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-002",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-003",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-004",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-005",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-006",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-007",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-008",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-009",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-010",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-011",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-012",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-013",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-014",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-015",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-016",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-017",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-018",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-019",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RQ-020",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "TR-00",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "TR-01",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "TR-02",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "TR-03",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "TR-04",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "TR-05",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "TR-06",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "TR-07",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "TR-08",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "TR-09",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "TR-10",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "TR-11",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "TR-12",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "AMB-R001",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "AMB-R002",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "AMB-R003",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "AMB-R004",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "AMB-R005",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "AMB-R006",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "AMB-R007",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "AMB-R008",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "AMB-R009",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "AMB-R010",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "AMB-R011",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "AMB-R012",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "AMB-R062",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FE-001",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FE-003",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FE-004",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FE-005",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FE-006",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FE-008",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FE-010",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FE-011",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FE-012",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FE-013",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FE-014",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FE-015",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "FE-018",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "WP-019",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "WP-020",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "WP-021",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "WP-022",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "WP-023",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "WP-024",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "WP-025",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "WP-026",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "WP-027",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "WP-028",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "WP-029",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "WP-030",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-002",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-003",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-004",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-005",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-006",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-007",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-008",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-009",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-010",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-011",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-012",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-013",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-014",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-015",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-016",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-017",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-018",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-019",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PDR-020",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-002",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-003",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-004",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-005",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-006",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-007",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-008",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-009",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-010",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-011",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-012",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-013",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-014",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-015",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-016",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-017",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-018",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-019",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "VS-020",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-002",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-003",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-004",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-005",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-006",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-007",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-008",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-009",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-010",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-011",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-012",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-013",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-014",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-015",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-016",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-017",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-018",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-019",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "SEC-020",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-002",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-003",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-004",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-005",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-006",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-007",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-008",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-009",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-010",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-011",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-012",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-013",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-014",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-015",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-016",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-017",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-018",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-019",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "QA-020",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-002",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-003",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-004",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-005",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-006",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-007",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-008",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-009",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-010",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-011",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-012",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-013",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-014",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-015",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-016",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-017",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "RG-018",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PUB-002",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PUB-003",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PUB-004",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PUB-005",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PUB-006",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PUB-007",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PUB-008",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PUB-009",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PUB-010",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PUB-011",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PUB-012",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PUB-013",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PUB-014",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PUB-015",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PUB-016",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "PUB-017",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-002",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-003",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-004",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-005",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-006",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-007",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-008",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-009",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-010",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-011",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-012",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-013",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-014",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-015",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-016",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-017",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-018",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-019",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "MR-020",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-002",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-003",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-004",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-005",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-006",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-007",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-008",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-009",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-010",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-011",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-012",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-013",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-014",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-015",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-016",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-017",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-018",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-019",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "LR-020",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "R022",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "R031",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "R034",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "R40",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "R41",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "R42",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "R43",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "R44",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "R45",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "R46",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "R47",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "R48",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "R49",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    },
+    {
+      "id": "R50",
+      "status": "MISSING_UNVERIFIED",
+      "source": "Desktop Tray App Idea conversation plus current repository inventory",
+      "reason": "Referenced in continuity material but no authoritative matching record file is present in the current checkout.",
+      "next_action": "Recover from the original archive; otherwise leave unavailable or create a new record only with explicit PROPOSED/BLOCKED status."
+    }
+  ]
+}
+
