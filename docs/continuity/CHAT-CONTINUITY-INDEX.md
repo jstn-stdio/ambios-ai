@@ -4,6 +4,8 @@ Source: `(AMBIOS)Desktop Tray App Idea` (`6b2a948f-182c-83ec-9461-6db270f9192c`)
 
 The conversation was read completely: 114 turns across 12 pages. Its local analysis is preserved at `.internal/chatgpt/AMBIOS-DESKTOP-TRAY-APP-IDEA.analysis.md`.
 
+The transcript also contains 1,241 fenced blocks, of which 61 are source-like by syntax heuristics. Their inventory is preserved at `.internal/chatgpt/CHAT-CODE-ARTIFACT-INVENTORY.md` and summarized in `docs/continuity/CHAT-CODE-ARTIFACT-INVENTORY.md`.
+
 ## Continuity themes
 
 | Theme | Chat evidence | Current record |
@@ -16,6 +18,7 @@ The conversation was read completely: 114 turns across 12 pages. Its local analy
 | RDEF continuation | Reconcile records, source, tests, releases, and blockers before continuation | `docs/architecture/REPOSITORY-RECONCILIATION.md` |
 | Security | Governance and independent verification must not be delegated to the model | `docs/architecture/TECHNOLOGY-STACK.md` |
 | Resource limits | 16 GiB RAM target; one local model initially | `docs/architecture/PLATFORM-COMPATIBILITY.md` |
+| Embedded artifacts | Source-like snippets are mixed with diagrams, commands, schemas, and generated examples | `docs/continuity/CHAT-CODE-ARTIFACT-INVENTORY.md` |
 
 ## Evidence boundary
 
