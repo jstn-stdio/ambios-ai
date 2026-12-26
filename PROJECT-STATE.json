@@ -12,7 +12,8 @@
     "No executable tests, package manifest, build entry point, or CI workflow are present",
     "R062 implementation is blocked until R061 prerequisites are verified",
     "Technology setup is documented but not qualified because executable package, test, build, and CI infrastructure is absent",
-    "The Desktop Tray conversation was fully analyzed, but its referenced R061 archive and source files are unavailable",
+    "The Desktop Tray conversation was inspected turn-by-turn; its referenced R061 archive and complete filename-identifiable source files are unavailable",
+    "159 source-like chat blocks were preserved privately; 25 structural candidates were reviewed and none met the complete-file promotion rule",
     "The chat claims 333 R061 files while its quoted manifest contains 331 path lines; archive verification is required"
   ],
   "active_work_packages": [],
