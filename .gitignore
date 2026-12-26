@@ -92,6 +92,13 @@ reports/
 screenshots/
 *.snap
 
+# Generated project state and local automation
+.ma/
+.omx/
+.codex/
+.internal/
+.vercel/
+
 # Misc
 *.tgz
 .cache/
@@ -118,9 +125,22 @@ release-evidence/
 *.seed
 *.dump
 *.sql.gz
-.internal
-.omx
-.ma
+
+# Python local environments and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.venv/
+venv/
+env/
+*.egg-info/
+.coverage
+htmlcov/
+
 # Local browser, package-manager, and OS state
 .eslintcache
 .stylelintcache
@@ -145,4 +165,3 @@ Thumbs.db
 /CLAUDE.md
 /CLAUDE.md.bak
 # END Ruler Generated Files
-.vercel
