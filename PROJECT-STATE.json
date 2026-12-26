@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "project": "AMBIOS AI",
-  "phase": "new-baseline-r065-implemented-local",
+  "phase": "new-baseline-r066-implemented-local",
   "latest_implemented_release": null,
   "latest_qualified_release": null,
-  "latest_proposed_release": "R066",
+  "latest_proposed_release": "R067",
   "current_task": "Implement the R062-R070 new baseline sequentially",
-  "next_action": "Define and implement R066 ambient desktop activation contract",
+  "next_action": "Define and implement R067 restricted execution contract",
   "blockers": [
     "R061 source archive and executable implementation are absent",
     "No executable tests, package manifest, build entry point, or CI workflow are present",
@@ -17,6 +17,7 @@
     "R063 local Chief of Staff proposal planner implemented with three additional passing unit tests",
     "R064 workstation qualification gate implemented with four additional passing unit tests; no physical benchmark claimed",
     "R065 voice qualification gate implemented with three additional passing unit tests; no physical device claimed",
+    "R066 desktop activation state machine implemented with three additional passing unit tests; no GUI or OS integration claimed",
     "159 source-like chat blocks were preserved privately; 25 structural candidates were reviewed and none met the complete-file promotion rule",
     "The chat claims 333 R061 files while its quoted manifest contains 331 path lines; archive verification is required"
   ],
@@ -46,6 +47,8 @@
     "qualification/release-gates/R064-WORKSTATION-QUALIFICATION.md",
     "docs/releases/R065.md",
     "qualification/release-gates/R065-VOICE-QUALIFICATION.md",
+    "docs/releases/R066.md",
+    "qualification/release-gates/R066-DESKTOP-ACTIVATION.md",
     "docs/continuity/CHAT-CONTINUITY-INDEX.md",
     "docs/continuity/CHAT-CODE-ARTIFACT-INVENTORY.md",
     "docs/continuity/CHAT-SOURCE-EXCERPT-ASSESSMENT.md",
