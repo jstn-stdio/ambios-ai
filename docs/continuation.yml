@@ -1,0 +1,56 @@
+version: 1
+project: AMBIOS
+framework: RDEF
+visibility: internal-only
+public_surface: forbidden
+mode: autonomous-with-gates
+source_of_truth: repository
+
+execution:
+  dependency_aware: true
+  continue_on_noncritical_blocker: true
+  max_parallel_tasks: 1
+  max_retries_per_task: 3
+  checkpoint_every_iteration: true
+  preserve_failed_experiments: true
+  require_fresh_evidence_for_acceptance: true
+
+authority:
+  human_required_for:
+    - capability_expansion
+    - security_policy_change
+    - external_provider_write
+    - production_release
+    - private_alpha_release
+  forbidden_automation:
+    - fabricate_test_results
+    - mark_unverified_as_qualified
+    - publish_secrets
+    - push_external_repositories_without_explicit_release_action
+
+selection:
+  order:
+    - release_dependencies
+    - blocked_risk_reduction
+    - security_and_qualification
+    - implementation
+    - documentation
+  stop_when:
+    - no_eligible_work
+    - human_review_required
+    - critical_blocker
+    - target_release_accepted
+
+release_target:
+  current: R061
+  target: R070
+  pending:
+    - R062
+    - R063
+    - R064
+    - R065
+    - R066
+    - R067
+    - R068
+    - R069
+    - R070

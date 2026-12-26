@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "project": "AMBIOS AI",
+  "phase": "repository-initialization",
+  "latest_implemented_release": null,
+  "latest_qualified_release": null,
+  "latest_proposed_release": null,
+  "current_task": "Canonical repository scaffold",
+  "next_action": "Parse and reconcile existing AMBIOS records",
+  "blockers": [],
+  "active_work_packages": [],
+  "evidence": [],
+  "release_decision": "HOLD"
+}
