@@ -1,14 +1,27 @@
 {
   "schema_version": 1,
   "project": "AMBIOS AI",
-  "phase": "repository-initialization",
+  "phase": "repository-reconciliation",
   "latest_implemented_release": null,
   "latest_qualified_release": null,
-  "latest_proposed_release": null,
-  "current_task": "Canonical repository scaffold",
-  "next_action": "Parse and reconcile existing AMBIOS records",
-  "blockers": [],
+  "latest_proposed_release": "R062",
+  "current_task": "Reconcile the documented R061 baseline against the actual checkout",
+  "next_action": "Locate or explicitly replace the missing R061 implementation archive",
+  "blockers": [
+    "R061 source archive and executable implementation are absent",
+    "No executable tests, package manifest, build entry point, or CI workflow are present",
+    "R062 implementation is blocked until R061 prerequisites are verified"
+  ],
   "active_work_packages": [],
-  "evidence": [],
+  "evidence": [
+    "docs/architecture/REPOSITORY-RECONCILIATION.md",
+    "docs/architecture/ACTUAL-FILE-TREE.md",
+    "docs/architecture/FILE-INVENTORY.md",
+    "docs/research/EXISTING-RECORD-INVENTORY.md",
+    "docs/research/RELEASE-INVENTORY.md",
+    "docs/research/RECORD-RECONCILIATION.md",
+    "docs/planning/DEPENDENCY-STATE.md",
+    "docs/planning/CURRENT-BLOCKERS.md"
+  ],
   "release_decision": "HOLD"
 }
