@@ -11,6 +11,7 @@ The repository contains historical R061 records but no R061 source archive, exec
 - R062 continuation cannot be honestly marked implemented.
 - Generated conversation code/path descriptions cannot serve as source evidence.
 - The chat's stated file count cannot be reconciled with its extracted path list without the archive.
+- The chat contains 159 source-like snippets, but none has enough provenance to establish a recoverable historical file.
 
 ## Exit conditions
 
